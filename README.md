@@ -1,8 +1,10 @@
 # GitHub Graph
 
-Visualize any public GitHub repository as an interactive dependency map. Parses JS/TS/JSX/TSX/Python source files using AST analysis — no AI, fully local.
+> *Because opening 50 browser tabs just to trace where one helper function came from is a cry for help.*
 
-![GitHub Graph screenshot](https://github.com/user-attachments/assets/placeholder)
+**Live:** [github-graph-one.vercel.app](https://github-graph-one.vercel.app)
+
+Visualize any public GitHub repository as an interactive dependency map. Parses JS/TS/JSX/TSX/Python source files using AST analysis — no AI, fully local.
 
 ## Features
 
