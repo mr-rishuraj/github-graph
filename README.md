@@ -1,6 +1,6 @@
 # GitHub Graph
 
-> *Because opening 50 browser tabs just to trace where one helper function came from is a cry for help.*
+Turns a GitHub repo into an interactive AST dependency graph so you can see how files connect without opening 40 tabs.
 
 **Live:** [github-graph-one.vercel.app](https://github-graph-one.vercel.app)
 
